@@ -1,0 +1,9 @@
+sources:
+  - name: staging
+    database: NY_TAXI_DETAILS
+    schema: RAW
+    tables:
+     - name: FHV_TRIPDATA
+     - name: GREEN_TRIPDATA
+     - name: FHVHV_TRIPDATA
+     - name: YELLOW_TRIPDATA
